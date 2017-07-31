@@ -2,4 +2,4 @@
 
 The menu looks like this. Use numbers 1-10 to execute commands.
 
-![](http://imgur.com/nMBITb9)
+![](http://imgur.com/a/rLAqe)
